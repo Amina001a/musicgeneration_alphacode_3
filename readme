@@ -1,0 +1,130 @@
+# 🎵 AI Music Generation
+
+## 📌 Project Overview
+
+This project is a simple AI-based Music Generator developed using Python. It reads multiple MIDI music files, extracts musical notes and chords, and generates a new melody by learning musical patterns from the dataset. The generated music is then saved as a new MIDI file.
+
+---
+
+## 🚀 Features
+
+- Read multiple MIDI files from a dataset
+- Extract notes and chords
+- Generate a new melody
+- Save the generated music as a MIDI file
+- Beginner-friendly implementation using Python and Music21
+
+---
+
+## 🛠 Technologies Used
+
+- Python 3
+- Music21
+- PrettyMIDI
+- NumPy
+- OS Module
+- Random Module
+
+---
+
+## 📂 Project Structure
+
+```
+project_3/
+│
+├── dataset/
+│   ├── Fur Elise.mid
+│   ├── Never-Gonna-Give-You-Up.mid
+│   ├── Pirates of the Caribbean.mid
+│   ├── Bohemian Rhapsody.mid
+│   └── The Beatles.mid
+│
+├── output/
+│   └── generated_music.mid
+│
+├── screenshots/
+│
+├── music_generation.py
+├── requirements.txt
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/music_generation_alphacode_3.git
+```
+
+Move into the project folder:
+
+```bash
+cd music_generation_alphacode_3
+```
+
+Install the required libraries:
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## ▶️ How to Run
+
+Run the following command:
+
+```bash
+python music_generation.py
+```
+
+---
+
+## 📁 Output
+
+After execution, a new MIDI music file will be created inside the **output** folder.
+
+Example:
+
+```
+output/generated_music.mid
+```
+
+Open the generated MIDI file using:
+
+- Windows Media Player
+- VLC Media Player
+- MuseScore
+- Any MIDI Player
+
+---
+
+## 📷 Screenshots
+
+Store screenshots of the project inside the **screenshots** folder.
+
+Suggested screenshots:
+
+- Project Structure
+- Terminal Output
+- Generated MIDI File
+
+---
+
+## 📈 Future Improvements
+
+- Implement LSTM-based deep learning for music generation.
+- Generate longer and more natural melodies.
+- Add a graphical user interface (GUI).
+- Support different music genres.
+
+---
+
+## 👩‍💻 Author
+
+**Amina**
+
+AI Internship Project – Alpha Code
